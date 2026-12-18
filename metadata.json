@@ -1,0 +1,6 @@
+{
+  "name": "Redline — Visual QA & Bug Triage Workbench",
+  "description": "Pin-point visual bugs directly on product screens, verify WCAG color contrast, compare before-and-after UI fixes, and manage release triage from one calm workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
